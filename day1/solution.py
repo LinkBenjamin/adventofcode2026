@@ -1,6 +1,6 @@
 from collections import Counter
 
-FILE = "testdata.txt"
+FILE = "test.txt"
 
 def load_data():
     lines = []
